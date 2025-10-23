@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grão Nobre - Cafeteria</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo">Grão Nobre</a>
+            
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#location">Localização</a></li>
+                    <li><a href="#contact" class="btn btn--primary">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Onde cada grão conta uma história.</h1>
+                    <p class="hero__subtitle">Descubra o sabor autêntico do café artesanal em um ambiente feito para você relaxar e se inspirar.</p>
+                    <a href="#menu" class="btn btn--secondary">Conheça nosso menu</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="specials">
+            <div class="container">
+                <h2 class="section-title">Nossos Favoritos</h2>
+                
+                <div class="specials-grid">
+                    
+                    <article class="coffee-card">
+                        <div class="coffee-card__image">
+                            <img src="https://imgs.search.brave.com/eDu1bq3AYu7hG0k7SoKr-hlx9fHxbJAl683K6Go1Uws/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAwLzM5LzExLzU3/LzM2MF9GXzM5MTE1/NzE4X0ZvNElvdDVx/ZnZiQXpOaHRFMjha/Y2NXU001VFp0VHF5/LmpwZw" alt="Xícara de Cappuccino com latte art.">
+                        </div>
+                        <div class="coffee-card__content">
+                            <h3 class="coffee-card__title">Cappuccino Italiano</h3>
+                            <p>O equilíbrio perfeito entre espresso intenso, leite vaporizado e espuma cremosa.</p>
+                        </div>
+                    </article>
+                    
+                    <article class="coffee-card">
+                        <div class="coffee-card__image">
+                            <img src="https://imgs.search.brave.com/o5RGrw9krXimgQK32ax2S9UAixVXFf7OQ0accxWTBNc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9jbG9zZS11cC1j/b2ZmZWUtc2VydmVk/LXRhYmxlLXJlc3Rh/dXJhbnRfMTA0ODk0/NC01NTE1MzMxLmpw/Zz9zZW10PWFpc19o/eWJyaWQmdz03NDAm/cT04MA" alt="Xícara pequena de café espresso.">
+                        </div>
+                        <div class="coffee-card__content">
+                            <h3 class="coffee-card__title">Espresso Puro</h3>
+                            <p>Um shot concentrado e aromático, a verdadeira essência do grão especial.</p>
+                        </div>
+                    </article>
+
+                    <article class="coffee-card">
+                        <div class="coffee-card__image">
+                            <img src="https://imgs.search.brave.com/Tkam-u6G5c5BQL4SWPF1IZMe_4cbUL79mz0ULDJSKO8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZWN5Y2xlLmNv/bS5ici93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNC8wNC8yOTE2/MTgzMS9jb2xkLWJy/ZXctMTAyNHg2ODMu/anBnLndlYnA" alt="Copo alto com café gelado Cold Brew.">
+                        </div>
+                        <div class="coffee-card__content">
+                            <h3 class="coffee-card__title">Cold Brew</h3>
+                            <p>Extração lenta a frio por 18 horas, resultando em uma bebida suave e refrescante.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-container">
+                <div class="about__image">
+                    <img src="img/o-barista-diligente-esta-preparando-cafe-com-leite-fresco-para-os-clientes-para-o-coffee-break-na-cafeteria.jpg" alt="Interior aconchegante da cafeteria Grão Nobre.">
+                </div>
+                <div class="about__content">
+                    <h2 class="section-title section-title--left">Mais que café, uma pausa.</h2>
+                    <p>No Grão Nobre, acreditamos que o café é um ritual. Desde 2010, selecionamos os melhores grãos de pequenos produtores e cuidamos de cada detalhe do processo, da torra à xícara.</p>
+                    <p>Nosso espaço foi pensado para ser seu refúgio na cidade. Um lugar para trabalhar, ler um livro ou simplesmente apreciar o momento.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Grão Nobre</h3>
+                    <p>Rua das Flores, 123 - São Paulo, SP</p>
+                    <p>(11) 98765-4321</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Grão Nobre Cafeteria. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      feather.replace()
+    </script>
+</body>
+</html>
